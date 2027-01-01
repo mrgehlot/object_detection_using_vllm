@@ -2,7 +2,9 @@
 
 ![demo](./demo_image.png)
 
-This repository demonstrates a real-time camera-based image understanding system powered by Vision Language Models (VLMs) through llama.cpp server integration.
+Point your webcam at something and a small vision language model, SmolVLM, tells you what it sees, in real time. The model runs on your own computer through llama.cpp, so the pictures go only to the server you choose.
+
+**[Open the page](https://mrgehlot.github.io/object_detection_using_vllm/)** once your llama.cpp server is running (see the setup below).
 
 ## Features
 
